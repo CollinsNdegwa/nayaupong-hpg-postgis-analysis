@@ -1,0 +1,12 @@
+year,dry_season_dec_mar,main_rains_apr_aug,residual_sep,secondary_rains_oct_nov,sum_of_four,annual_total,difference_mm,note
+2015,56.3,333.7,19.1,169.6,578.7,578.8,-0.1,Four windows cover all 12 months (Sep is its own residual window); differences of 0.1 mm or less are rounding
+2016,58.1,482.8,15.8,87.5,644.2,644.2,0.0,Four windows cover all 12 months (Sep is its own residual window); differences of 0.1 mm or less are rounding
+2017,83.8,411.6,55.0,262.0,812.4,812.4,0.0,Four windows cover all 12 months (Sep is its own residual window); differences of 0.1 mm or less are rounding
+2018,164.8,723.2,15.9,63.8,967.7,967.7,0.0,Four windows cover all 12 months (Sep is its own residual window); differences of 0.1 mm or less are rounding
+2019,129.3,425.1,40.6,312.3,907.3,907.3,0.0,Four windows cover all 12 months (Sep is its own residual window); differences of 0.1 mm or less are rounding
+2020,183.5,585.9,86.5,303.7,1159.6,1159.6,0.0,Four windows cover all 12 months (Sep is its own residual window); differences of 0.1 mm or less are rounding
+2021,72.4,378.7,58.3,84.6,594.0,594.1,-0.1,Four windows cover all 12 months (Sep is its own residual window); differences of 0.1 mm or less are rounding
+2022,75.4,314.9,74.2,87.2,551.7,551.7,0.0,Four windows cover all 12 months (Sep is its own residual window); differences of 0.1 mm or less are rounding
+2023,106.6,296.2,43.7,205.2,651.7,651.7,0.0,Four windows cover all 12 months (Sep is its own residual window); differences of 0.1 mm or less are rounding
+2024,131.3,533.5,46.4,284.3,995.5,995.5,0.0,Four windows cover all 12 months (Sep is its own residual window); differences of 0.1 mm or less are rounding
+2025,163.5,451.1,30.6,439.2,1084.4,1084.4,0.0,Four windows cover all 12 months (Sep is its own residual window); differences of 0.1 mm or less are rounding
