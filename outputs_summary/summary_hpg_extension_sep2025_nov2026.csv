@@ -1,0 +1,3 @@
+period,data_status,months_n,mean_rain_mm,mean_rain_pct_normal,mean_ndvi,mean_et_8day,mean_lst_c
+post_HPG,complete,14,84.93,133.4,0.5639,11.72,26.19
+post_HPG,rainfall not yet released for this month (CHIRPS),1,,,0.665,14.89,24.77

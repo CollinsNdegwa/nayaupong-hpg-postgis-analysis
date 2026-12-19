@@ -1,0 +1,3 @@
+period,months_n,mean_rain_mm,mean_normal_mm,mean_rain_z,mean_ndvi
+post_HPG,4,124.69,54.41,0.964,0.5652
+pre_HPG,128,66.0,61.33,0.076,0.5661
